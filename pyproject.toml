@@ -1,0 +1,23 @@
+[project]
+name = "data-labs"
+version = "0.1.0"
+description = "Data engineering fundamentals, production pipelines, distributed systems, and automation."
+readme = "README.md"
+authors = [
+    { name = "Viraj Deokar" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+data-labs = "data_labs:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
